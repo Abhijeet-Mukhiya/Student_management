@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Students | CampusFlow</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body data-page="manage">
+    <div class="app-shell">
+        <aside class="sidebar" id="sidebar"><a class="brand" href="index.html"><span
+                    class="brand-mark">✦</span><span>Student<span class="brand-accent">Hub</span></span></a>
+            <nav class="side-nav"><a href="index.html" class="nav-item"><span>⌂</span> Home</a><a href="addstudent.html"
+                    class="nav-item"><span>＋</span> Add Student</a><a href="managestudent.html"
+                    class="nav-item active"><span>♙</span> Manage Students</a><a href="about.html"
+                    class="nav-item"><span>ⓘ</span> About</a><a href="contact.html" class="nav-item"><span>✆</span>
+                    Contact</a></nav>
+            <div class="sidebar-footer">CampusFlow<br><small>Student Management System</small></div>
+        </aside>
+        <main class="main-content">
+            <header class="topbar"><button class="menu-btn" id="menuBtn">☰</button>
+                <div><span class="top-title">Manage Students</span><span class="top-subtitle"> / Student
+                        directory</span></div>
+                <div class="top-actions"><button class="icon-btn" id="themeBtn">◐</button>
+                    <div class="user-avatar">S</div>
+                </div>
+            </header>
+            <section class="page-content">
+                <div class="page-heading">
+                    <div><span class="mini-label">STUDENT DIRECTORY</span>
+                        <h1>Manage Students</h1>
+                        <p>Search, filter and update registered student records.</p>
+                    </div><a href="addstudent.html" class="btn btn-primary">＋ Add Student</a>
+                </div>
+                <div class="overview-grid">
+                    <div class="overview-card"><span class="stat-icon blue">♙</span>
+                        <div><small>Total Students</small><strong id="manageStudentCount">0</strong></div>
+                    </div>
+                    <div class="overview-card"><span class="stat-icon green">⌁</span>
+                        <div><small>Active Records</small><strong id="activeCount">0</strong></div>
+                    </div>
+                    <div class="overview-card"><span class="stat-icon orange">▦</span>
+                        <div><small>Programs</small><strong id="programCount">0</strong></div>
+                    </div>
+                </div>
+                <section class="table-card">
+                    <div class="table-toolbar">
+                        <div>
+                            <h2>Student Directory</h2>
+                            <p id="resultText">All registered students</p>
+                        </div>
+                        <div class="filters"><label class="search-box"><span>⌕</span><input id="searchStudent"
+                                    type="search" placeholder="Search students..."></label><select id="facultyFilter">
+                                <option value="">All Courses</option>
+                                <option>BSc CSIT</option>
+                                <option>BIT</option>
+                                <option>BCA</option>
+                                <option>BBA</option>
+                                <option>BBS</option>
+                                <option>BA</option>
+                                <option>BFA</option>
+                                <option>B.Tech</option>
+                            </select><select id="semesterFilter">
+                                <option value="">All Semesters</option>
+                                <option value="1">1st</option>
+                                <option value="2">2nd</option>
+                                <option value="3">3rd</option>
+                                <option value="4">4th</option>
+                                <option value="5">5th</option>
+                                <option value="6">6th</option>
+                                <option value="7">7th</option>
+                                <option value="8">8th</option>
+                            </select><button class="clear-filter" id="clearFilters">Clear</button></div>
+                    </div>
+                    <div class="table-wrap">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>#</th>
+                                    <th>Student</th>
+                                    <th>Contact</th>
+                                    <th>Course</th>
+                                    <th>Semester</th>
+                                    <th>Address</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody id="studentTableBody"></tbody>
+                        </table>
+                    </div>
+                </section>
+            </section>
+        </main>
+    </div>
+    <div class="mobile-backdrop" id="backdrop"></div>
+    <script src="script.js"></script>
+</body>
+
+</html>

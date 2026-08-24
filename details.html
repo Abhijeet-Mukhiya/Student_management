@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Details | CampusFlow</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body data-page="details">
+    <div class="app-shell">
+        <aside class="sidebar" id="sidebar"><a class="brand" href="index.html"><span
+                    class="brand-mark">✦</span><span>Student<span class="brand-accent">Hub</span></span></a>
+            <nav class="side-nav"><a href="index.html" class="nav-item"><span>⌂</span> Home</a><a href="addstudent.html"
+                    class="nav-item"><span>＋</span> Add Student</a><a href="managestudent.html"
+                    class="nav-item active"><span>♙</span> Manage Students</a><a href="about.html"
+                    class="nav-item"><span>ⓘ</span> About</a><a href="contact.html" class="nav-item"><span>✆</span>
+                    Contact</a></nav>
+            <div class="sidebar-footer">CampusFlow<br><small>Student Management System</small></div>
+        </aside>
+        <main class="main-content">
+            <header class="topbar"><button class="menu-btn" id="menuBtn">☰</button>
+                <div><span class="top-title">Student Details</span><span class="top-subtitle"> / Profile</span></div>
+                <div class="top-actions"><button class="icon-btn" id="themeBtn">◐</button>
+                    <div class="user-avatar">S</div>
+                </div>
+            </header>
+            <section class="page-content">
+                <div class="page-heading">
+                    <div><span class="mini-label">STUDENT PROFILE</span>
+                        <h1>Student Details</h1>
+                        <p>Complete information for the selected student.</p>
+                    </div><a href="managestudent.html" class="btn btn-outline">← Back to List</a>
+                </div>
+                <section class="profile-card">
+                    <div class="profile-top">
+                        <div class="profile-avatar" id="profileAvatar">A</div>
+                        <div><span class="profile-status">● Registered Student</span>
+                            <h2 id="stName">Student Name</h2>
+                            <p id="stFacultyTop">Course</p>
+                        </div>
+                        <div class="profile-actions"><button class="btn btn-light" id="editProfile">Edit
+                                Student</button><button class="btn btn-danger" id="deleteProfile">Delete
+                                Student</button></div>
+                    </div>
+                    <div class="detail-grid">
+                        <div class="detail-block"><span>Personal Information</span>
+                            <div class="detail-row"><b>Email</b>
+                                <p id="stEmail">—</p>
+                            </div>
+                            <div class="detail-row"><b>Contact</b>
+                                <p id="stContact">—</p>
+                            </div>
+                            <div class="detail-row"><b>Gender</b>
+                                <p id="stGender">—</p>
+                            </div>
+                            <div class="detail-row"><b>Date of Birth</b>
+                                <p id="stDob">—</p>
+                            </div>
+                            <div class="detail-row"><b>Address</b>
+                                <p id="stAddress">—</p>
+                            </div>
+                        </div>
+                        <div class="detail-block"><span>Academic Information</span>
+                            <div class="detail-row"><b>Course</b>
+                                <p id="stFaculty">—</p>
+                            </div>
+                            <div class="detail-row"><b>Semester</b>
+                                <p id="stSemester">—</p>
+                            </div>
+                            <div class="detail-row"><b>Enrollment Year</b>
+                                <p id="stYear">—</p>
+                            </div>
+                            <div class="detail-row"><b>Student ID</b>
+                                <p id="stId">—</p>
+                            </div>
+                            <div class="detail-row"><b>Notes</b>
+                                <p id="stNotes">—</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </section>
+        </main>
+    </div>
+    <div class="mobile-backdrop" id="backdrop"></div>
+    <script src="script.js"></script>
+</body>
+
+</html>

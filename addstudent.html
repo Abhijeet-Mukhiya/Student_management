@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Add Student | CampusFlow</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body data-page="add">
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar"><a class="brand" href="index.html">
+      <span class="brand-mark">✦</span>
+      <span>Student<span class="brand-accent">Hub</span></span></a>
+
+      <nav class="side-nav">
+        <a href="index.html" class="nav-item"><span>⌂</span> Home</a>
+        <a href="addstudent.html" class="nav-item active"><span>＋</span> Add Student</a>
+        <a href="managestudent.html" class="nav-item"><span>♙</span> Manage Students</a>
+        <a href="about.html" class="nav-item"><span>ⓘ</span> About</a>
+        <a href="contact.html" class="nav-item"><span>✆</span> Contact</a>
+      </nav>
+
+      <div class="sidebar-footer">CampusFlow<br><small>Student Management System</small></div>
+    </aside>
+    <main class="main-content">
+      <header class="topbar"><button class="menu-btn" id="menuBtn">☰</button>
+        <div><span class="top-title" id="formPageTitle">Add Student</span><span class="top-subtitle"> / Student
+            information</span></div>
+        <div class="top-actions"><button class="icon-btn" id="themeBtn">◐</button>
+          <div class="user-avatar">S</div>
+        </div>
+      </header>
+      <section class="page-content">
+        <div class="page-heading">
+          <div><span class="mini-label">STUDENT INFORMATION</span>
+            <h1 id="formTitle">Add New Student</h1>
+            <p>Enter personal and academic information below.</p>
+          </div><a href="managestudent.html" class="btn btn-outline">← Back to Students</a>
+        </div>
+        <section class="form-card">
+          <form id="studentForm">
+            <div class="form-section-title"><span>01</span>
+              <div>
+                <h2>Personal Information</h2>
+                <p>Basic details of the student</p>
+              </div>
+            </div>
+            <div class="form-grid">
+              <label class="field"><span>Full Name *</span><input id="name" type="text" placeholder="Enter full name"
+                  required></label>
+              <label class="field"><span>Email Address *</span><input id="email" type="email"
+                  placeholder="student@example.com" required></label>
+              <label class="field"><span>Contact Number *</span><input id="contact" type="tel" inputmode="numeric"
+                  placeholder="98XXXXXXXX" required></label>
+              <label class="field"><span>Date of Birth</span><input id="dob" type="date"></label>
+              <label class="field"><span>Gender</span><select id="gender">
+                  <option value="">Select gender</option>
+                  <option>Male</option>
+                  <option>Female</option>
+                  <option>Other</option>
+                </select></label>
+              <label class="field field-wide"><span>Address *</span><input id="address" type="text"
+                  placeholder="City, District, Nepal" required></label>
+            </div>
+            <div class="form-divider"></div>
+            <div class="form-section-title"><span>02</span>
+              <div>
+                <h2>Academic Information</h2>
+                <p>Program and current study level</p>
+              </div>
+            </div>
+            <div class="form-grid">
+              <label class="field"><span>Course / Faculty *</span><select id="faculty" required>
+                  <option value="">Select course</option>
+                  <option>BSc CSIT</option>
+                  <option>BIT</option>
+                  <option>BCA</option>
+                  <option>BBA</option>
+                  <option>BBS</option>
+                  <option>BA</option>
+                  <option>BFA</option>
+                  <option>B.Tech</option>
+                </select></label>
+              <label class="field"><span>Semester *</span><select id="semester" required>
+                  <option value="">Select semester</option>
+                  <option value="1">First Semester</option>
+                  <option value="2">Second Semester</option>
+                  <option value="3">Third Semester</option>
+                  <option value="4">Fourth Semester</option>
+                  <option value="5">Fifth Semester</option>
+                  <option value="6">Sixth Semester</option>
+                  <option value="7">Seventh Semester</option>
+                  <option value="8">Eighth Semester</option>
+                </select></label>
+              <label class="field"><span>Enrollment Year</span><select id="year">
+                  <option value="">Select year</option>
+                  <option>2026</option>
+                  <option>2025</option>
+                  <option>2024</option>
+                  <option>2023</option>
+                </select></label>
+              <label class="field field-wide"><span>Notes</span><textarea id="notes" rows="4"
+                  placeholder="Optional notes about the student"></textarea></label>
+            </div>
+            <div class="form-actions"><a href="managestudent.html" class="btn btn-outline">Cancel</a><button
+                type="reset" class="btn btn-light">Reset</button><button type="submit" id="submitBtn"
+                class="btn btn-primary">Save Student</button></div>
+          </form>
+        </section>
+      </section>
+    </main>
+  </div>
+  <div class="mobile-backdrop" id="backdrop"></div>
+
+  <script src="script.js"></script>
+  
+</body>
+</html>

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | CampusFlow</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body data-page="home">
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">✦</span>
+        <span>Campus<span class="brand-accent">Flow</span></span></a>
+
+      <nav class="side-nav">
+        <a href="index.html" class="nav-item active"><span>⌂</span> Home</a>
+        <a href="addstudent.html" class="nav-item"><span>＋</span> Add Student</a>
+        <a href="managestudent.html" class="nav-item"><span>♙</span> Manage Students</a>
+        <a href="about.html" class="nav-item"><span>ⓘ</span> About</a>
+        <a href="contact.html" class="nav-item"><span>✆</span> Contact</a>
+      </nav>
+
+      <div class="sidebar-footer">CampusFlow<br><small>Student Management System</small></div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+        <div><span class="top-title">Home</span><span class="top-subtitle"> / Welcome</span></div>
+        <div class="top-actions"><button class="icon-btn" id="themeBtn" title="Toggle theme">◐</button>
+          <div class="user-avatar">S</div>
+        </div>
+      </header>
+
+      <section class="page-content home-content">
+        <section class="campus-hero campus-hero-v2">
+          <img src="assets/campus-professional.jpg" alt="College campus">
+          <div class="hero-overlay">
+            <p class="eyebrow light">SMART CAMPUS MANAGEMENT</p>
+            <h1>Keep every student record <span>clear, connected and easy to manage.</span></h1>
+            <p>A professional workspace for registering students, maintaining records and finding information in
+              seconds.</p>
+            <div class="hero-actions">
+              <a href="addstudent.html" class="btn btn-primary">＋ Register Student</a>
+              <a href="managestudent.html" class="btn btn-glass">Open Directory →</a>
+            </div>
+          </div>
+        </section>
+
+        <section class="welcome-grid">
+          <div class="welcome-card intro-card">
+            <span class="mini-label">QUICK START</span>
+            <h2>Welcome back 👋</h2>
+            <p>Use the shortcuts to register a new student or open your student directory.</p>
+            <div class="quick-links">
+              <a href="addstudent.html" class="quick-card"><span class="quick-icon purple">＋</span>
+                <div><strong>Add Student</strong><small>Register a new record</small></div><b>→</b>
+              </a>
+              <a href="managestudent.html" class="quick-card"><span class="quick-icon green">♙</span>
+                <div><strong>Manage Students</strong><small>Search and update records</small></div><b>→</b>
+              </a>
+              <a href="about.html" class="quick-card"><span class="quick-icon blue">ⓘ</span>
+                <div><strong>About System</strong><small>Learn how it works</small></div><b>→</b>
+              </a>
+            </div>
+          </div>
+          <div class="stats-panel">
+            <div class="panel-heading">
+              <div><span class="mini-label">OVERVIEW</span>
+                <h2>Student Summary</h2>
+              </div><a href="managestudent.html">View directory →</a>
+            </div>
+            <div class="stats-grid">
+              <div class="stat-tile"><span class="stat-icon blue">♙</span>
+                <div><small>Total Students</small><strong id="totalStudents">0</strong></div>
+              </div>
+              <div class="stat-tile"><span class="stat-icon green">⌘</span>
+                <div><small>Computer</small><strong id="computerStudents">0</strong></div>
+              </div>
+              <div class="stat-tile"><span class="stat-icon orange">▦</span>
+                <div><small>Management</small><strong id="managementStudents">0</strong></div>
+              </div>
+              <div class="stat-tile"><span class="stat-icon pink">✦</span>
+                <div><small>Other Programs</small><strong id="otherStudents">0</strong></div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </section>
+    </main>
+  </div>
+  <div class="mobile-backdrop" id="backdrop"></div>
+
+  <script src="script.js"></script>
+  
+</body>
+</html>
